@@ -1,0 +1,188 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ozzy Trades — Send Photos for a Job Review</title><link rel="icon" href="data:,"><style>
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+:root{--bg:#ffffff;--soft:#f4f8fb;--paper:#fff;--ink:#16212c;--navy:#1B3A5B;--mid:#2E7FA8;--cyan:#5BC4E0;--muted:#5d6772;--line:#e6ecf1;--green:#1f9d57;--blue:#1877f2;--dark:#0f1f2e;--grad:linear-gradient(135deg,#3a90ba,#1B3A5B);--r:22px;--shadow:0 18px 48px rgba(27,58,91,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
+a{color:inherit}
+h1,h2,h3{color:var(--navy);font-weight:800;letter-spacing:-.03em}
+.top{background:var(--navy);color:#dcebf4 ;color:#e3eef6;padding:11px 18px;text-align:center;font-size:13px;font-weight:700;letter-spacing:.01em}
+.nav{display:flex;justify-content:space-between;align-items:center;max-width:1160px;margin:auto;padding:18px 20px}
+.logo{font-size:23px;font-weight:800;letter-spacing:-.04em;color:var(--navy)}
+.nav a{background:var(--grad);color:#fff;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:800;box-shadow:0 12px 24px rgba(27,58,91,.24)}
+.hero{max-width:1160px;margin:0 auto;padding:40px 20px 50px;display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+h1{font-size:clamp(40px,6vw,72px);line-height:1.0;margin:0 0 20px}
+.lead{font-size:20px;line-height:1.55;color:var(--muted)}.hero .lead strong{color:var(--navy)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 16px}
+.btn{padding:16px 24px;border-radius:999px;text-decoration:none;font-weight:800;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,box-shadow .15s}
+.btn.primary{background:var(--grad);color:#fff;box-shadow:0 14px 28px rgba(27,58,91,.26)}
+.btn.primary:hover{transform:translateY(-2px)}
+.btn.secondary{background:#fff;border:1.5px solid var(--line);color:var(--navy)}.btn.secondary:hover{border-color:var(--mid)}
+.risk{display:grid;gap:9px;margin-top:18px;color:#3a4651;font-weight:700;font-size:14px}
+.risk span{display:inline-flex;gap:9px;align-items:center}.risk span:before{content:'✓';color:var(--green);font-weight:800}
+.collage{display:grid;grid-template-columns:1.15fr .85fr;gap:12px;height:600px}
+.tile{border-radius:24px;position:relative;overflow:hidden;border:1px solid rgba(27,58,91,.08);box-shadow:var(--shadow);background-size:cover;background-position:center}
+.tile:nth-child(1){grid-row:span 2;background-image:linear-gradient(180deg,rgba(15,31,46,.04),rgba(15,31,46,.40)),url('assets/hero1.jpg')}
+.tile:nth-child(2){background-image:linear-gradient(180deg,rgba(15,31,46,.04),rgba(15,31,46,.34)),url('assets/hero2.jpg')}
+.tile:nth-child(3){background-image:linear-gradient(180deg,rgba(15,31,46,.06),rgba(15,31,46,.44)),url('assets/hero3.jpg')}
+.tile:after{content:attr(data-label);position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);border-radius:999px;padding:9px 13px;font-size:12px;font-weight:800;color:var(--navy)}
+.fb-badge{position:absolute;top:14px;left:14px;background:#fff;border-radius:13px;padding:10px 13px;font-weight:800;color:var(--navy);box-shadow:0 12px 30px rgba(0,0,0,.16)}.fb-badge span{color:var(--cyan)}
+section{padding:68px 20px}.wrap{max-width:1160px;margin:auto}
+h2{font-size:clamp(32px,4.4vw,58px);line-height:1.02;margin:0 0 18px}
+.sub{color:var(--muted);font-size:18px;line-height:1.58;max-width:760px}
+.bar{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:20px}
+.proof{background:#fff;padding:26px}.proof b{display:block;font-size:22px;letter-spacing:-.03em;color:var(--navy)}.proof span{color:var(--muted);line-height:1.45;font-size:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 8px 24px rgba(27,58,91,.05)}
+.card.dark{background:var(--dark);color:#fff;border-color:var(--dark)}.card.dark h2{color:#fff}.card p{color:var(--muted);line-height:1.62}.card.dark p{color:#c7d4df}
+.feed{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.post{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(27,58,91,.05)}
+.post-head{display:flex;gap:10px;align-items:center;padding:14px 14px 0}.avatar{width:36px;height:36px;border-radius:50%;background:var(--grad)}
+.meta{font-size:12px;color:var(--muted);line-height:1.25}.meta b{display:block;color:var(--navy);font-size:13px}
+.photo{height:200px;margin:14px;border-radius:16px;background-size:cover;background-position:center;background-image:url('assets/feed1.jpg')}
+.post:nth-child(2) .photo{background-image:url('assets/feed2.jpg')}.post:nth-child(3) .photo{background-image:url('assets/feed3.jpg')}
+.post:nth-child(4) .photo{background-image:url('assets/feed4.jpg')}.post:nth-child(5) .photo{background-image:url('assets/feed5.jpg')}.post:nth-child(6) .photo{background-image:url('assets/feed6.jpg')}
+.post-body{padding:0 16px 18px}.post-body b{display:block;color:var(--navy)}.post-body p{font-size:14px;line-height:1.48;color:var(--muted);margin:6px 0 0}
+.list{display:grid;gap:10px;margin-top:18px}.item{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-weight:700;color:var(--navy)}
+.dark .item{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);color:#fff}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+.step{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;min-height:138px;box-shadow:0 8px 24px rgba(27,58,91,.05)}.step b{color:var(--navy)}
+.num{font-size:13px;color:var(--cyan);font-weight:800;letter-spacing:.13em;margin-bottom:28px}
+.quote-strip{background:var(--grad);color:#fff;border-radius:0}.quote-strip .wrap{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}.quote-strip h2{margin:0;color:#fff}.quote-strip p{color:#dcebf6;margin:10px 0 0;line-height:1.5}
+.quote-strip a{background:#fff;color:var(--navy);padding:16px 22px;border-radius:999px;text-decoration:none;font-weight:800;white-space:nowrap}
+.form-band{background:var(--soft)}.form-grid{display:grid;grid-template-columns:.86fr 1.14fr;gap:28px;align-items:start}
+.form-wrap{background:#fff;border-radius:26px;padding:26px;border:1px solid var(--line);box-shadow:var(--shadow)}
+form{display:grid;gap:14px}label{font-size:13px;font-weight:800;color:var(--navy);display:grid;gap:7px}
+input,select,textarea{width:100%;border:1.5px solid var(--line);background:#fff;border-radius:13px;padding:14px;font:inherit;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--mid);box-shadow:0 0 0 3px rgba(46,127,168,.14)}
+textarea{resize:vertical}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{border:0;background:var(--grad);color:#fff;border-radius:999px;padding:18px;font-weight:800;font-size:16px;cursor:pointer;box-shadow:0 14px 28px rgba(27,58,91,.24)}
+.photo-note{font-size:13px;color:var(--muted);line-height:1.5;margin:0}.success{display:none;padding:26px}.success h3{font-size:30px;letter-spacing:-.03em;margin:0 0 8px;color:var(--navy)}
+footer{padding:40px 22px;color:var(--muted);text-align:center;border-top:1px solid var(--line)}
+.job-note{position:absolute;right:14px;bottom:58px;width:min(260px,70%);background:rgba(255,255,255,.95);border:1px solid rgba(255,255,255,.8);border-radius:18px;padding:14px;box-shadow:0 18px 45px rgba(0,0,0,.18)}.job-note b{display:block;font-size:14px;letter-spacing:-.02em;color:var(--navy)}.job-note p{margin:5px 0 0;color:#5d6772;font-size:12px;line-height:1.42}
+.mini-photos{position:absolute;right:14px;top:58px;display:grid;grid-template-columns:repeat(3,88px);gap:9px}.mini-photos span{position:relative;height:88px;border-radius:14px;background-size:cover;background-position:center;background-image:url('assets/bath_before.jpg');border:2px solid rgba(255,255,255,.92);box-shadow:0 12px 28px rgba(0,0,0,.22)}.mini-photos span:nth-child(2){background-image:url('assets/stage_during.jpg')}.mini-photos span:nth-child(3){background-image:url('assets/bath_after.jpg')}.mini-photos span:after{content:attr(data-stage);position:absolute;left:5px;bottom:5px;background:rgba(27,58,91,.92);color:#fff;font-size:10px;font-weight:800;letter-spacing:.03em;padding:3px 7px;border-radius:999px}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}.check{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;display:grid;gap:10px;box-shadow:0 8px 24px rgba(27,58,91,.05)}.check .tiny{font-size:12px;font-weight:800;color:var(--cyan);letter-spacing:.13em;text-transform:uppercase}.check b{font-size:19px;letter-spacing:-.02em;color:var(--navy)}.check p{margin:0;color:var(--muted);line-height:1.52}
+.callout{background:var(--dark);color:#fff;border-radius:26px;padding:30px;margin-top:24px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}.callout h2{color:#fff}.callout p{margin:8px 0 0;color:#c7d4df;line-height:1.5}.callout a{background:#fff;color:var(--navy);padding:16px 22px;border-radius:999px;text-decoration:none;font-weight:800;white-space:nowrap}
+.sticky-mobile{display:none}
+.outcomes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}.outcome{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 8px 24px rgba(27,58,91,.05)}.outcome b{display:block;font-size:19px;letter-spacing:-.02em;color:var(--navy)}.outcome p{margin:8px 0 0;color:var(--muted);line-height:1.5}
+.operator{background:#fff;border:1px solid var(--line);border-radius:26px;padding:28px;margin-top:24px;display:grid;grid-template-columns:.82fr 1.18fr;gap:26px;align-items:center;box-shadow:var(--shadow)}
+.operator-shot{min-height:300px;border-radius:22px;position:relative;overflow:hidden;background-size:cover;background-position:center 20%;background-image:linear-gradient(180deg,rgba(15,31,46,.05),rgba(15,31,46,.4)),url('assets/operator-v2.jpg')}
+.operator-shot:after{content:'You deal with one tradie directly';position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);padding:9px 13px;border-radius:999px;font-size:12px;font-weight:800;color:var(--navy)}.operator h2{font-size:clamp(28px,3.8vw,48px)}.operator p{color:var(--muted);line-height:1.6}
+.urgency{background:#eef6fb;border:1px solid #cfe3f1;border-radius:18px;padding:18px;margin-top:18px;color:#23485f}.urgency b{display:block;margin-bottom:6px;color:var(--navy)}
+.form-kicker,.offer-name{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:13px;font-weight:800;color:var(--mid);margin-bottom:14px}
+.quick-contact{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 14px 45px rgba(27,58,91,.07)}.quick-contact h3{margin:0 0 6px;font-size:22px;letter-spacing:-.03em;color:var(--navy)}.quick-contact p{margin:0 0 14px;color:var(--muted);line-height:1.45;font-size:14px}
+.contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.contact-btn{text-decoration:none;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:14px 12px;font-weight:800;text-align:center;font-size:13px;display:flex;align-items:center;justify-content:center;min-height:50px;color:var(--navy);transition:transform .12s}
+.contact-btn:hover{transform:translateY(-2px)}
+.contact-btn.hot{background:#25D366;color:#06351b;border-color:#25D366}.contact-btn.dark{background:var(--navy);color:#fff;border-color:var(--navy)}.contact-btn.blue{background:#1877f2;color:#fff;border-color:#1877f2}.contact-btn.email{background:#fff;color:var(--navy)}
+.form-actions-note,.quick-note,.small-safe,.form-actions-note{font-size:13px;color:var(--muted);line-height:1.45;margin-top:10px}
+.ghl-status{display:none;margin-top:12px;border-radius:16px;padding:13px;background:#eef7f1;border:1px solid #cde3d4;color:#284b38;font-size:14px;line-height:1.45}
+.success-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.success-actions a{text-decoration:none;border-radius:14px;padding:14px 10px;font-weight:800;text-align:center;font-size:13px}.success-actions .wa{background:#25D366;color:#06351b}.success-actions .sms{background:var(--navy);color:#fff}.success-actions .msg{background:#1877f2;color:#fff}
+.nowrap{white-space:nowrap}
+.route{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.route-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 8px 24px rgba(27,58,91,.05)}.route-card b{display:block;font-size:17px;letter-spacing:-.02em;color:var(--navy)}.route-card p{margin:7px 0 0;color:var(--muted);line-height:1.45;font-size:14px}
+.promise-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.promise{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(27,58,91,.05)}.promise b{display:block;color:var(--navy)}.promise p{margin:7px 0 0;color:var(--muted);line-height:1.48}
+.speed{background:#eef7f1;border:1px solid #cde3d4;color:#284b38;border-radius:18px;padding:16px;margin-top:14px;font-size:14px;line-height:1.45}.speed b{display:block;margin-bottom:4px}
+@media(max-width:880px){.hero,.split,.form-grid,.quote-strip .wrap,.callout,.operator{grid-template-columns:1fr}.collage{height:430px}.feed{grid-template-columns:1fr}.bar,.steps,.checklist,.outcomes,.route,.promise-row{grid-template-columns:1fr 1fr}.contact-grid,.success-actions{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}}
+@media(max-width:520px){h1{font-size:42px}section{padding:50px 18px}.bar,.steps,.checklist,.outcomes,.route,.promise-row,.contact-grid,.success-actions{grid-template-columns:1fr}.nav a{display:none}.job-note{width:auto;left:14px;right:14px}.mini-photos{display:none}.sticky-mobile{display:block;position:fixed;left:14px;right:14px;bottom:14px;z-index:30;background:#25D366;color:#06351b;text-align:center;padding:16px 18px;border-radius:14px;text-decoration:none;font-weight:800;box-shadow:0 18px 50px rgba(37,211,102,.4)}body{padding-bottom:74px}}
+</style><!-- Selected direction: V2 raw/Facebook-proof, Hormozi photo-review offer -->
+<!-- ===== META PIXEL — paste your Pixel ID below and uncomment before launch (or let GHL inject it) =====
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', 'YOUR_PIXEL_ID_HERE');
+fbq('track', 'PageView');
+</script>
+===== /META PIXEL ===== --></head><body><div class="top">Sydney renovation and repair work — send photos first</div><nav class="nav"><div class="logo">Ozzy Trades</div><a href="#review">Send photos</a></nav><header class="hero"><div><h1>Get the job sorted without <span class="nowrap">the runaround.</span></h1><p class="lead">For Sydney homeowners and landlords with repairs, make-good work or messy multi-trade jobs. Send photos first — an Ozzy Trades tradie reviews the visible scope and tells you the cleanest next step.</p><div class="btns"><a class="btn primary" href="#review">Send photos for review</a><a class="btn secondary" href="#suitable">See suitable jobs</a></div><div class="risk"><span>Free Photo Review</span><span>You deal with one tradie directly</span><span>If it is not a fit, you will be told upfront</span></div><div class="quick-contact"><h3>Prefer to message?</h3><p>Fastest path: send suburb + 3 photos + what needs doing.</p><div class="contact-grid"><a class="contact-btn hot" href="https://wa.me/61483968239?text=Hi%20Abdul%2C%20I%27d%20like%20a%20free%20photo%20review.%0A%0ASuburb%3A%20%0AJob%20type%3A%20%0ATiming%20%28ASAP%20%2F%20few%20weeks%20%2F%20planning%29%3A%20%0AWhat%20needs%20doing%3A%20%0A%0AI%27ll%20send%20photos%20next." target="_blank" rel="noopener">WhatsApp</a><a class="contact-btn dark" href="sms:+61483968239?&body=Hi%20Abdul%2C%20I%27d%20like%20a%20free%20photo%20review.%0A%0ASuburb%3A%20%0AJob%20type%3A%20%0ATiming%20%28ASAP%20%2F%20few%20weeks%20%2F%20planning%29%3A%20%0AWhat%20needs%20doing%3A%20%0A%0AI%27ll%20send%20photos%20next.">Text us</a><a class="contact-btn blue" href="https://m.me/ozzytrades" target="_blank" rel="noopener">Messenger</a><a class="contact-btn email" href="mailto:ozzytradesptyltd@gmail.com">Email</a></div></div></div><div class="collage"><div class="tile" data-label="Renovation / repair"><div class="fb-badge"><span>Photo-first</span> job review</div><div class="mini-photos"><span data-stage="Before" title="Before"></span><span data-stage="During" title="During"></span><span data-stage="After" title="After"></span></div><div class="job-note"><b>Send 3–6 photos first</b><p>Wide shot, close-up, and any damage/problem area. we can then tell you the cleanest next step.</p></div></div><div class="tile" data-label="Shopfront works"></div><div class="tile" data-label="Make-good / end-of-lease repairs"></div></div></header>
+<section><div class="wrap"><div class="bar"><div class="proof"><b>Photo-first</b><span>Send photos before you commit to anything.</span></div><div class="proof"><b>Clear next step</b><span>Quote path, site visit, more info, or not a fit.</span></div><div class="proof"><b>One contact</b><span>your Ozzy tradie scopes and coordinates where needed.</span></div><div class="proof"><b>Best-fit jobs</b><span>Property work likely around $3k–$300k.</span></div></div></div></section>
+<section class="quote-strip"><div class="wrap"><div><span class="offer-name">Free Photo Review</span><h2>Know what to do before you chase quotes.</h2><p>Send the suburb, job type, timing, budget range and photos. an Ozzy Trades tradie reviews the visible scope and sends you the cleanest next step: quote path, site visit, more info needed, or a clear “not a fit”.</p></div><a href="#review">Send photos</a></div></section>
+<section><div class="wrap"><h2>What to send for a faster answer.</h2><p class="sub">Most vague quotes happen because the first message has no context. This gives us enough to review the job properly without making you fill out a huge form.</p><div class="checklist"><div class="check"><span class="tiny">01</span><b>3–6 clear photos</b><p>One wide shot, one close-up, and any damage/problem areas. Video is useful if the space is awkward.</p></div><div class="check"><span class="tiny">02</span><b>Suburb + property type</b><p>Home, investment property, shopfront or managed property — access and location matter.</p></div><div class="check"><span class="tiny">03</span><b>Timing and urgency</b><p>ASAP, next few weeks, or planning stage. This helps separate urgent repairs from future ideas.</p></div><div class="check"><span class="tiny">04</span><b>Rough budget range</b><p>Not to lock you in — it helps us avoid wasting your time if the job and budget do not match.</p></div></div><div class="callout"><div><h2>Not sure if it is a fit?</h2><p>Send it anyway. A clear “not for us” is better than chasing five trades and getting silence.</p></div><a href="#review">Check my job</a></div></div></section>
+<section><div class="wrap"><h2>What you get back.</h2><p class="sub">The goal is not to trap you in a sales call. It is to give you the next practical move.</p><div class="outcomes"><div class="outcome"><b>Quote or site-visit path</b><p>If the job is clear and suitable, you get moved toward the right quote or site-visit path.</p></div><div class="outcome"><b>More info needed</b><p>If photos are not enough, we can tell you what detail, measurement or angle is missing.</p></div><div class="outcome"><b>Not a fit</b><p>If it is too small, outside scope or not worth your time, you get told upfront.</p></div></div><div class="route"><div class="route-card"><b>1. Review the photos</b><p>What can be understood from the first look.</p></div><div class="route-card"><b>2. Check job fit</b><p>Size, timing, suburb, access and likely trades.</p></div><div class="route-card"><b>3. Send next move</b><p>Quote path, site visit, extra detail or not a fit.</p></div><div class="route-card"><b>4. Move fast if suitable</b><p>No long sales process before you know the path.</p></div></div><div class="operator"><div class="operator-shot"></div><div><h2>A real person reviews the job.</h2><p>Ozzy Trades is not trying to be a faceless lead form. You deal with one experienced tradie directly: he checks the job, thinks through the likely trade path, and helps move suitable work toward a clear quote or site visit.</p><div class="urgency"><b>If the problem is getting worse, send photos earlier.</b> Water damage, wall damage, make-good deadlines and rental/pre-sale prep usually become more expensive when left vague.</div></div></div></div></section>
+<section id="suitable"><div class="wrap"><h2>Jobs Ozzy Trades can review.</h2><p class="sub">Renovation, repair and property improvement jobs where photos help us understand the scope before a quote or site visit.</p><div class="feed"><div class="post"><div class="post-head"><div class="avatar"></div><div class="meta"><b>Ozzy Trades</b>Home renovation enquiry</div></div><div class="photo"></div><div class="post-body"><b>Bathroom / laundry refresh</b><p>Send wide photos, close-ups, measurements and what you want changed.</p></div></div><div class="post"><div class="post-head"><div class="avatar"></div><div class="meta"><b>Ozzy Trades</b>Outdoor enquiry</div></div><div class="photo"></div><div class="post-body"><b>Backyard / sunroom work</b><p>Useful for outdoor improvements that need more than a tiny patch job.</p></div></div><div class="post"><div class="post-head"><div class="avatar"></div><div class="meta"><b>Ozzy Trades</b>Commercial enquiry</div></div><div class="photo"></div><div class="post-body"><b>Shopfront / make-good</b><p>For handover, lease, repair and presentation work where timing matters.</p></div></div><div class="post"><div class="post-head"><div class="avatar"></div><div class="meta"><b>Ozzy Trades</b>Repair enquiry</div></div><div class="photo"></div><div class="post-body"><b>Garage or property repair</b><p>Turns visible problems into a clearer scope and next quote step.</p></div></div><div class="post"><div class="post-head"><div class="avatar"></div><div class="meta"><b>Ozzy Trades</b>Make-good enquiry</div></div><div class="photo"></div><div class="post-body"><b>Painting and plastering</b><p>Good for rental/pre-sale prep and multi-trade repair jobs.</p></div></div><div class="post"><div class="post-head"><div class="avatar"></div><div class="meta"><b>Ozzy Trades</b>Property prep enquiry</div></div><div class="photo"></div><div class="post-body"><b>Pre-sale / rental preparation</b><p>Useful when timing matters before sale, lease or handover.</p></div></div></div></div></section>
+<section><div class="wrap split"><div class="card dark"><h2>Best fit jobs.</h2><p>Best suited for property owners with real work to sort, not tiny cheapest-quote odd jobs.</p><div class="list"><div class="item">Bathroom, laundry and kitchen refreshes</div><div class="item">Painting, plastering, flooring and repairs</div><div class="item">Multi-trade property improvement work</div><div class="item">Rental, pre-sale and shopfront make-good jobs</div></div></div><div class="card"><h2>What you get first.</h2><p>A useful first step before you commit to anything.</p><div class="list"><div class="item">Likely trade/s needed</div><div class="item">What details or photos matter</div><div class="item">Whether a site visit makes sense</div><div class="item">If Ozzy Trades is not the right fit, a clear upfront answer</div></div></div></div></section>
+<section><div class="wrap"><h2>The promise is simple.</h2><p class="sub">You are not booking a random sales visit. You are sending enough context for a practical first answer.</p><div class="promise-row"><div class="promise"><b>No-obligation first look</b><p>Send the job first and we'll simply give you the next step — then see if it's something we can help with. If it is not the right fit, you get told clearly instead of being dragged through calls.</p></div><div class="promise"><b>Easy to continue by message</b><p>After the short form, the enquiry can continue by SMS, Messenger or phone once photos are sent.</p></div></div><div class="speed"><b>Response expectation:</b> We review suitable enquiries as soon as practical. Urgent water damage, make-good deadlines and rental/pre-sale prep should be sent earlier, not after the problem grows.</div></div></section>
+<section><div class="wrap"><h2>How it works.</h2><p class="sub">A short first step for busy homeowners, landlords and property managers.</p><div class="steps"><div class="step"><div class="num">01</div><b>Send photos, suburb and job type</b></div><div class="step"><div class="num">02</div><b>We check fit and likely scope</b></div><div class="step"><div class="num">03</div><b>You get the next practical step</b></div><div class="step"><div class="num">04</div><b>Quote, site visit or coordinated trades</b></div></div></div></section>
+<section class="form-band" id="review"><div class="wrap form-grid"><div><span class="form-kicker">Free Photo Review</span><h2>Send the job before the runaround starts.</h2><p class="sub">Short form first. Photos after by SMS or Messenger. We check the visible scope, job fit and cleanest next step before you waste time chasing quotes.</p><div class="urgency"><b>Best-fit jobs:</b> renovation, repair, make-good and property improvement work with real scope — usually around $3k–$300k.</div></div>
+<div class="quick-contact"><h3>Want to skip the form?</h3><p>Message us directly. Send suburb + 3 photos + a short description.</p><div class="contact-grid"><a class="contact-btn hot" href="https://wa.me/61483968239?text=Hi%20Abdul%2C%20I%27d%20like%20a%20free%20photo%20review.%0A%0ASuburb%3A%20%0AJob%20type%3A%20%0ATiming%20%28ASAP%20%2F%20few%20weeks%20%2F%20planning%29%3A%20%0AWhat%20needs%20doing%3A%20%0A%0AI%27ll%20send%20photos%20next." target="_blank" rel="noopener">WhatsApp</a><a class="contact-btn dark" href="sms:+61483968239?&body=Hi%20Abdul%2C%20I%27d%20like%20a%20free%20photo%20review.%0A%0ASuburb%3A%20%0AJob%20type%3A%20%0ATiming%20%28ASAP%20%2F%20few%20weeks%20%2F%20planning%29%3A%20%0AWhat%20needs%20doing%3A%20%0A%0AI%27ll%20send%20photos%20next.">SMS</a><a class="contact-btn blue" href="https://m.me/ozzytrades" target="_blank" rel="noopener">Messenger</a><a class="contact-btn email" href="tel:+61483968239">Call 0483 968 239</a></div><p class="form-actions-note">Fastest reply: message photos straight after you submit.</p></div>
+<div class="form-wrap">
+  <form class="lead-form">
+    <div class="two"><label>Name<input required name="name" autocomplete="name"></label><label>Phone<input required name="phone" autocomplete="tel"></label></div><label>Email <span style="color:#8a8177;font-weight:500">(optional)</span><input name="email" type="email" autocomplete="email"></label>
+    <div class="two"><label>Suburb<input required name="suburb"></label><label>Property type<select name="property"><option>Home I own</option><option>Investment property</option><option>Property I manage</option><option>Commercial / shopfront</option><option>Other</option></select></label></div>
+    <div class="two"><label>Job type<select name="job"><option>Bathroom / laundry refresh</option><option>Kitchen update</option><option>Painting / plastering</option><option>Flooring</option><option>Pre-sale or rental prep</option><option>Multi-trade repair</option><option>Outdoor / sunroom improvement</option><option>Commercial / shopfront</option><option>Other</option></select></label><label>Budget range<select name="budget"><option>Select budget range</option><option>$3k–$15k</option><option>$15k–$50k</option><option>$50k–$150k</option><option>$150k–$300k+</option><option>Not sure yet</option></select></label></div>
+    <div class="two"><label>Timing<select name="timing"><option>ASAP</option><option>2–4 weeks</option><option>1–3 months</option><option>Planning stage</option></select></label><label>Can you send photos?<select name="photos"><option>Yes — I have photos</option><option>I can take photos</option><option>Not yet</option></select></label></div>
+    <label>What needs doing?<textarea rows="4" name="details" placeholder="Short version is fine. Example: bathroom refresh, leaking area, damaged wall, shopfront make-good..."></textarea></label>
+    <p class="photo-note">After this, send photos by SMS or Messenger. Best photos: wide shot, close-up, problem area, and any access issues.</p><p class="small-safe">No-obligation first look. If it is not a fit, you will be told upfront.</p>
+    <input type="hidden" name="source" value="Ozzy Trades landing page"><input type="hidden" name="offer" value="Free Photo Review"><button type="submit">Start 2-minute job review</button><div class="ghl-status"></div>
+  </form>
+  <div class="success"><h3>Job details received.</h3><p>Next step: send 3–6 photos now so we can review the visible scope, job fit and cleanest path forward.</p><div class="success-actions"><a class="wa" href="https://wa.me/61483968239?text=Hi%2C%20I%20just%20submitted%20the%20Ozzy%20Trades%20photo%20review%20form.%20Here%20are%20the%20job%20photos%3A%20" target="_blank" rel="noopener">Send photos on WhatsApp</a><a class="sms" href="sms:+61483968239?&body=Hi%2C%20I%20just%20submitted%20the%20Ozzy%20Trades%20photo%20review%20form.%20Here%20are%20the%20job%20photos%3A%20">Send photos by SMS</a><a class="msg" href="https://m.me/ozzytrades" target="_blank" rel="noopener">Open Messenger</a></div></div>
+</div>
+</div></section><footer>© 2026 Ozzy Trades. Sydney renovation, repair and property improvement enquiries.</footer>
+<script>
+  const GHL_WEBHOOK_URL = 'PASTE_GHL_WEBHOOK_URL_HERE';
+  const OZZY_CONTACT = { phone: '0483 968 239', phoneE164: '+61483968239', email: 'ozzytradesptyltd@gmail.com', facebook: 'https://www.facebook.com/ozzytrades/' };
+
+  // Safe pixel helper — no-ops until the Meta Pixel snippet in <head> is uncommented.
+  function track(event, params) {
+    if (typeof fbq === 'function') { try { fbq('track', event, params || {}); } catch (e) {} }
+  }
+
+  function formToPayload(form) {
+    const data = Object.fromEntries(new FormData(form).entries());
+    return {
+      ...data,
+      business: 'Ozzy Trades',
+      lead_source: 'Ozzy Trades landing page',
+      preferred_next_step: 'Free Photo Review',
+      submitted_at: new Date().toISOString(),
+      page_url: window.location.href
+    };
+  }
+
+  document.querySelectorAll('form').forEach(form => {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const wrap = form.closest('.form-wrap');
+      const status = wrap?.querySelector('.ghl-status');
+      const payload = formToPayload(form);
+      localStorage.setItem('ozzy_last_lead', JSON.stringify(payload));
+
+      if (status) {
+        status.style.display = 'block';
+        status.textContent = 'Saving enquiry...';
+      }
+
+      if (GHL_WEBHOOK_URL && !GHL_WEBHOOK_URL.includes('PASTE_GHL')) {
+        try {
+          const res = await fetch(GHL_WEBHOOK_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          if (!res.ok) throw new Error('GHL webhook returned ' + res.status);
+        } catch (err) {
+          console.warn('GHL capture failed; lead saved locally for manual recovery.', err);
+          if (status) status.textContent = 'Enquiry saved locally. Please also SMS or WhatsApp your photos to us.';
+        }
+      } else {
+        console.info('GHL webhook not configured yet. Lead saved locally:', payload);
+      }
+
+      track('Lead', { content_name: 'Free Photo Review form', value: payload.budget || '', currency: 'AUD' });
+
+      if (wrap) {
+        wrap.querySelector('form').style.display = 'none';
+        wrap.querySelector('.success').style.display = 'block';
+        wrap.querySelector('.success').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    });
+  });
+
+  // Message-path clicks (WhatsApp / SMS / Messenger / email / call / sticky) count as Contact events.
+  document.querySelectorAll('.contact-btn, .sticky-mobile, .success-actions a').forEach(el => {
+    el.addEventListener('click', () => {
+      track('Contact', { content_name: el.textContent.trim().slice(0, 40) });
+    });
+  });
+</script>
+<a class="sticky-mobile" href="https://wa.me/61483968239?text=Hi%20Abdul%2C%20I%27d%20like%20a%20free%20photo%20review.%0A%0ASuburb%3A%20%0AJob%20type%3A%20%0ATiming%20%28ASAP%20%2F%20few%20weeks%20%2F%20planning%29%3A%20%0AWhat%20needs%20doing%3A%20%0A%0AI%27ll%20send%20photos%20next." target="_blank" rel="noopener">WhatsApp us</a></body></html>
